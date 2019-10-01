@@ -1,1 +1,3 @@
-Welcome to the edu wiki!
+This repository has become a collection of minor projects revolving around any development courses or tutorials I have done along the way. There is little need for documentation as most of the sub directories have individual README files associated with their contents.
+
+I have done my best to outline the source of the course as well if you are interested in utilizing these assets. Many of the assets will become deprecated as time goes on, but will lead you down a path that may help.
